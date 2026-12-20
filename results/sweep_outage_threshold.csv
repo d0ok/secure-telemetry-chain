@@ -1,0 +1,6 @@
+param,runs,frames,genuine_n,false_positives,outages,outages_detected,link_false_alarms,loss_mismatch_runs,duplicate_n,duplicate_detected,replay_n,replay_detected,tampered_n,tampered_detected,duplicate_rate,replay_rate,tampered_rate,attack_detection_rate,fp_rate,detect_latency_mean
+2,20,2000,27028,0,40,40,2433,0,0,0,0,0,0,0,,,,,0.0,1.075
+3,20,2000,27028,0,40,40,705,0,0,0,0,0,0,0,,,,,0.0,2.0
+5,20,2000,27028,0,40,40,58,0,0,0,0,0,0,0,,,,,0.0,3.9375
+8,20,2000,27028,0,40,40,3,0,0,0,0,0,0,0,,,,,0.0,6.9
+12,20,2000,27028,0,40,40,0,0,0,0,0,0,0,0,,,,,0.0,10.9

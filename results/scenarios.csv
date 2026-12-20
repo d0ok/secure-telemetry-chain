@@ -1,0 +1,10 @@
+scenario,runs,frames,genuine_n,false_positives,outages,outages_detected,link_false_alarms,loss_mismatch_runs,duplicate_n,duplicate_detected,replay_n,replay_detected,tampered_n,tampered_detected,duplicate_rate,replay_rate,tampered_rate,attack_detection_rate,fp_rate,detect_latency_mean
+clean,20,2000,40000,0,0,0,0,0,0,0,0,0,0,0,,,,,0.0,
+loss,20,2000,35982,0,0,0,0,0,0,0,0,0,0,0,,,,,0.0,
+duplication,20,2000,40000,0,0,0,0,0,3987,3987,0,0,0,0,1.0,,,1.0,0.0,
+replay,20,2000,40000,0,0,0,0,0,0,0,3953,3953,0,0,,1.0,,1.0,0.0,
+tampering,20,2000,35966,0,0,0,2,0,0,0,0,0,4034,4034,,,1.0,1.0,0.0,
+reordering,20,2000,40000,0,0,0,0,0,0,0,0,0,0,0,,,,,0.0,
+outages,20,2000,37000,0,40,40,0,0,0,0,0,0,0,0,,,,,0.0,4.5
+combined,20,2000,33382,0,40,40,0,0,1654,1654,1743,1743,1823,1823,1.0,1.0,1.0,1.0,0.0,4.6625
+harsh,20,2000,23634,0,40,40,243,0,4741,4741,5954,5954,6005,6005,1.0,1.0,1.0,1.0,0.0,4.65
