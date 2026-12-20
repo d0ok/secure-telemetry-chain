@@ -1,6 +1,5 @@
 # Secure Telemetry Chain with Anomaly Detection
 
-[![tests](https://github.com/d0ok/secure-telemetry-chain/actions/workflows/tests.yml/badge.svg)](https://github.com/d0ok/secure-telemetry-chain/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -205,11 +204,6 @@ The false-positive rate is not absolute: it depends on how much genuine traffic 
 ## Possible extensions
 
 Persist receiver state and handle sequence wraparound; model adaptive attackers (selective delay, forgery attempts); add key rotation with a key identifier; add an MQTT transport with `paho-mqtt`; extend the experimental scenarios.
-
-## Documentation
-
-- [`docs/Secure_Telemetry_Report.docx`](docs/Secure_Telemetry_Report.docx): full results report (English)
-- [`docs/Presentation_Telemetrie_Securisee.pptx`](docs/Presentation_Telemetrie_Securisee.pptx): oral presentation (French)
 
 ## License
 
